@@ -1,0 +1,44 @@
+{
+  "name": "react-sdk-course-workspace",
+  "private": true,
+  "version": "0.0.0",
+  "description": "Training workspace for learning how to build, test, version, and publish a React SDK.",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run build -w @acme/react-widget-sdk",
+    "dev": "npm run dev -w @acme/react-widget-playground",
+    "storybook": "HOME=$(pwd)/.local-home STORYBOOK_DISABLE_TELEMETRY=1 storybook dev -p 6006",
+    "build-storybook": "HOME=$(pwd)/.local-home STORYBOOK_DISABLE_TELEMETRY=1 storybook build",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "changeset": "changeset",
+    "version-packages": "changeset version",
+    "release:dry-run": "npm_config_cache=$(pwd)/.npm-cache npm pack -w @acme/react-widget-sdk --dry-run"
+  },
+  "devDependencies": {
+    "@changesets/cli": "^2.29.5",
+    "@storybook/addon-essentials": "^8.6.14",
+    "@storybook/addon-interactions": "^8.6.14",
+    "@storybook/blocks": "^8.6.14",
+    "@storybook/react-vite": "^8.6.14",
+    "@storybook/test": "^8.6.14",
+    "@testing-library/jest-dom": "^6.6.3",
+    "@testing-library/react": "^16.3.0",
+    "@testing-library/user-event": "^14.6.1",
+    "@types/node": "^22.15.21",
+    "@types/react": "^18.3.23",
+    "@types/react-dom": "^18.3.7",
+    "@vitejs/plugin-react": "^4.4.1",
+    "jsdom": "^26.1.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "storybook": "^8.6.14",
+    "tsup": "^8.4.0",
+    "typescript": "^5.8.3",
+    "vite": "^5.4.19",
+    "vitest": "^2.1.9"
+  }
+}
