@@ -1,5 +1,6 @@
 import { useState } from "react";
 import {
+  HelpText,
   LaunchButton,
   StatusBadge,
   createSdkVersionLabel
@@ -17,6 +18,11 @@ export default function App() {
           This app acts like a downstream customer. It imports your package the
           same way a real product team would.
         </p>
+
+        <HelpText>
+          Use the launch button to simulate opening your widget; the badge
+          reflects whether a launch has occurred.
+        </HelpText>
 
         <div className="playground-row">
           <LaunchButton label="Launch chat widget" onLaunch={setLaunchCount} />

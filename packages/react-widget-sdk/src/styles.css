@@ -40,3 +40,10 @@
   background: #fee2e2;
   color: #991b1b;
 }
+
+.sdk-help-text {
+  color: #4a5568;
+  font-size: 0.875rem;
+  line-height: 1.5;
+  margin: 0.75rem 0 0;
+}

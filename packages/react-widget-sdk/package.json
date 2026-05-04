@@ -25,7 +25,7 @@
     "react-dom": "^18.0.0 || ^19.0.0"
   },
   "scripts": {
-    "build": "tsup src/index.ts --format esm,cjs --dts --external react,react-dom --loader .css=copy",
+    "build": "tsup src/index.ts --format esm,cjs --dts --external react,react-dom && cp src/styles.css dist/styles.css",
     "test": "vitest run packages/react-widget-sdk",
     "lint:types": "tsc --project tsconfig.json"
   }
