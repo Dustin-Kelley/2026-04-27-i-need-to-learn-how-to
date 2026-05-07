@@ -13,7 +13,7 @@ Read:
 - `packages/react-widget-sdk/src/stories/LaunchButton.stories.tsx`
 - `packages/react-widget-sdk/src/stories/StatusBadge.stories.tsx`
 
-## Why Storybook matters for SDK work
+## Why Storybook matters for SDK work  
 
 - it lets you develop components without booting the consumer app
 - it captures edge cases as named stories

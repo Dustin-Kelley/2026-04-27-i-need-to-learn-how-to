@@ -22,3 +22,9 @@ export const CustomLabel: Story = {
     label: "Start checkout flow"
   }
 };
+
+export const LoadingDisabled: Story = {
+  args: {
+    loading: true
+  }
+};

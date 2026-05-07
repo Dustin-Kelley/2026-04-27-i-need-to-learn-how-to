@@ -4,6 +4,10 @@
   border-radius: 999px;
   color: #f7fff7;
   cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
   font-size: 0.95rem;
   font-weight: 700;
   padding: 0.8rem 1.2rem;
@@ -11,6 +15,27 @@
 
 .sdk-button:hover {
   filter: brightness(1.08);
+}
+
+.sdk-button:disabled {
+  cursor: not-allowed;
+  filter: none;
+  opacity: 0.72;
+}
+
+.sdk-button__spinner {
+  width: 0.95rem;
+  height: 0.95rem;
+  border-radius: 999px;
+  border: 2px solid rgba(247, 255, 247, 0.55);
+  border-top-color: rgba(247, 255, 247, 1);
+  animation: sdk-spin 0.9s linear infinite;
+}
+
+@keyframes sdk-spin {
+  to {
+    transform: rotate(360deg);
+  }
 }
 
 .sdk-badge {
